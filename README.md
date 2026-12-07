@@ -1,6 +1,6 @@
 # Smart Roster Management System
 
-Live app: <URL> · Demo video: <URL>
+
 
 ## Setup
 ```
